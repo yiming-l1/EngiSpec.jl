@@ -1,0 +1,12 @@
+# Local Julia environment and generated outputs
+Manifest.toml
+.julia_depot/
+results/
+reference/
+# Notebook and editor state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
